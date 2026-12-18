@@ -1,0 +1,1067 @@
+# CHILIUPDATER - spis repozytorium. Edytuj recznie albo megabuilder.py.
+# Blok na wersje: [nazwa], kategoria=, wymaga=, tytul=, opis=,
+# zbudowano=, plik=, zmiany=
+tytul=Pracownia K-200
+ikona=repo.iko
+ikona_sha256=7f26f1e2d34e66469b8f6264f6d24c4b68960752d944043f19d60af8a0432346
+
+[abacus]
+ikona_sha256=cb0f1a14346e112242009e0e897996e101855c671a49ba5d46bd7a6cda563700
+ikona=abacus/ikona.iko
+kategoria=APLIKACJE
+tytul=ABACUS
+opis=arkusz kalkulacyjny z formulami
+zbudowano=2026-12-18 05:37:04
+plik=abacus/abacus_20261218053704.plp
+rozmiar=70311
+sha256=9e21f9f5162b1d19544d1e4cd16e279a85f51cbf89dbf1922bc0a6b238e9b06f
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[budzet]
+ikona_sha256=6510aaa0187810e7158df836beef0a1b83a16bcc89cc3e4291bad7d0d5063970
+ikona=budzet/ikona.iko
+kategoria=APLIKACJE
+tytul=BUDZET
+opis=ksiega przychodow i wydatkow
+zbudowano=2026-12-18 05:37:04
+plik=budzet/budzet_20261218053704.plp
+rozmiar=19787
+sha256=f553337a26f9296364d157d733b6271e885eafb85d615e46425475035d969363
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[chili]
+ikona_sha256=cf1d7717ed95af2ad167427e02fa268fd31b4a88827ff5db957070bbdd9beb6c
+ikona=chili/ikona.iko
+historia_sha256=2eaed046c75eee4aac7b0b82bae6de0cd49f8cf79a28da05511f4773c09f1faf
+historia=chili/zmiany.txt
+kategoria=SYSTEMOWE
+tytul=CHILIUPDATER
+opis=aktualizacje programow z repozytoriow
+zbudowano=2026-12-18 05:37:04
+plik=chili/chili_20261218053704.plp
+rozmiar=67383
+sha256=7221d35ed927f19658a3a6ba63e608d7d9fc4495192ed5c65634380fa838849c
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+zmiany=1.2: karta gry otwierana z innego programu (--karta <nazwa> <klucz tworcy>), ESC wraca prosto do niego
+
+[chopin]
+ikona_sha256=1f1ca7367dcd16a2ef44f7839c2924610da54104d4cda15ddcbd862946d6d372
+ikona=chopin/ikona.iko
+kategoria=APLIKACJE
+tytul=CHOPIN
+opis=edytor muzyki MIDI
+zbudowano=2026-12-18 05:37:04
+plik=chopin/chopin_20261218053704.plp
+rozmiar=111155
+sha256=fae36668cd3a8a9778a85bd9af12a032be2b207dd8af2fd68f41c7e259f5074a
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[czat]
+ikona_sha256=be41fcb6cfd1d09878f03305d016142bcc7906a7793d8706f8e85b5095f83bb2
+ikona=czat/ikona.iko
+kategoria=APLIKACJE
+tytul=CZAT
+opis=prywatne, szyfrowane rozmowy ze znajomymi: we dwoje i w pokojach
+zbudowano=2026-12-18 05:37:04
+plik=czat/czat_20261218053704.plp
+rozmiar=172109
+sha256=4fb1afe398c8b660f3fff8d93b48bc4d589d57044a55318740fbe1e65108fa82
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[diagnostyka]
+ikona_sha256=b41adc3c42545ff54dc46f958e8473d6310a1eda433f5f3c9884222514542bb9
+ikona=diagnostyka/ikona.iko
+kategoria=SYSTEMOWE
+tytul=DIAGNOSTYKA
+opis=przeglad zdrowia maszyny i testy podzespolow
+zbudowano=2026-12-18 05:37:04
+plik=diagnostyka/diagnostyka_20261218053704.plp
+rozmiar=62422
+sha256=0a5cd170636549e33ec02a5386ced0854f791bfb8531ee6ec9c0ca8411f9d468
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[gabriel]
+ikona_sha256=1ab0089ae58f09b69b5329a671aa03a7ad587e588c455ebc26bb32fea4b731c7
+ikona=gabriel/ikona.iko
+kategoria=APLIKACJE
+tytul=G.A.B.R.I.E.L
+opis=sieci znajomych: zakladanie, zaproszenia, czlonkowie, pliki
+zbudowano=2026-12-18 05:37:05
+plik=gabriel/gabriel_20261218053705.plp
+rozmiar=89146
+sha256=8e0164fe904fdfd01c8cf1bf746d8e32fd06740a3f0b9783ad3dca08c29c60c1
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[glify]
+ikona_sha256=2d436317ebc9321f3bcc68b2208764235b0a777791b1efe63d4135c7e64d31ff
+ikona=glify/ikona.iko
+kategoria=APLIKACJE
+tytul=GLIFY
+opis=edytor grafik i ikon .iko z warstwami
+zbudowano=2026-12-18 05:37:05
+plik=glify/glify_20261218053705.plp
+rozmiar=104070
+sha256=4148230c45e870c12d2e3d0f71f58138313ee05476d6701f31a5c34f523f0f8d
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[kalkulator]
+ikona_sha256=26043f7f7b58e729bc5285b1bc74cc198c5ce95ff3f610a12785d6cd2f3487c4
+ikona=kalkulator/ikona.iko
+kategoria=APLIKACJE
+tytul=KALKULATOR
+opis=kalkulator
+zbudowano=2026-12-18 05:37:05
+plik=kalkulator/kalkulator_20261218053705.plp
+rozmiar=20657
+sha256=b1442380a5d92f7107ec16e36e3fe0950c67bab3e71ff787f99af0987efffb16
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[kartki]
+ikona_sha256=68a6a333549bbab5b33aef648fc78530f6971bc203f657c110bdd1c4f11ae840
+ikona=kartki/ikona.iko
+kategoria=APLIKACJE
+tytul=KARTKI
+opis=kartki okolicznosciowe z wlasna pamiecia
+zbudowano=2026-12-18 05:37:05
+plik=kartki/kartki_20261218053705.plp
+rozmiar=200842
+sha256=bc074cf02eca8bb00564992201c381ab1f3f09eb56568b1508a8b735bac4c12d
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[kartoteka]
+ikona_sha256=92a72862135c8eb5ddbd616d0cdc70ed18e41e1334f6a65309e21665cd30d3a4
+ikona=kartoteka/ikona.iko
+kategoria=APLIKACJE
+tytul=KARTOTEKA
+opis=fiszki z powtorkami, grami i postepem nauki
+zbudowano=2026-12-18 05:37:05
+plik=kartoteka/kartoteka_20261218053705.plp
+rozmiar=78129
+sha256=05117a6e913642f640854191f7eead5d527e02dda6c7504f5155839fe7deedb4
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[komandor]
+ikona_sha256=eba4aab8e6b3c22a455a4616c2616aefc45487a648493feec2587e7fc5237544
+ikona=komandor/ikona.iko
+kategoria=SYSTEMOWE
+tytul=KOMANDOR
+opis=dwupanelowy menedzer plikow
+zbudowano=2026-12-18 05:37:05
+plik=komandor/komandor_20261218053705.plp
+rozmiar=50367
+sha256=d634ec51d32333c1fce51e863508b893d4367188137e347987da2e6ccfd591f1
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[menedzer]
+ikona_sha256=a8bdfa54397fd02b23070e6f99da039876ed59e3866ef59d5f605dfaab9a62f5
+ikona=menedzer/ikona.iko
+kategoria=SYSTEMOWE
+tytul=MENEDZER
+opis=uprawnienia programow
+zbudowano=2026-12-18 05:37:05
+plik=menedzer/menedzer_20261218053705.plp
+rozmiar=47748
+sha256=b396f83ebd4afcd688d310674fb81faa07116f60973926dfbe44441d02a25cde
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[menu]
+ikona_sha256=0c3f700265623f1f474a767383fa270255f33e2ccae306ca3a81a7ed8e77a30c
+ikona=menu/ikona.iko
+kategoria=SYSTEMOWE
+tytul=MENU
+opis=wybor programow
+zbudowano=2026-12-18 05:37:05
+plik=menu/menu_20261218053705.plp
+rozmiar=19052
+sha256=a49644478e936e5faedeac0308b5475bacc2ec40d167b0ffd4017983f7f182e6
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[morse]
+ikona_sha256=ca20506b19382c1de5fb92c45fb3dfc443129115fefce67d9dae80d8aca7cadc
+ikona=morse/ikona.iko
+kategoria=APLIKACJE
+tytul=MORSE
+opis=koder i trener alfabetu Morse'a
+zbudowano=2026-12-18 05:37:06
+plik=morse/morse_20261218053706.plp
+rozmiar=19719
+sha256=27de61c0ff865c4c4b5bb61d0da2f7c7dec638bc3f30c9c463f78f93975f632e
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[muzyka]
+ikona_sha256=902978e4eaf993c9b12578578c266117e59f9e0062bc1d69e3adddbcd44b6414
+ikona=muzyka/ikona.iko
+kategoria=APLIKACJE
+tytul=MUZYKA
+opis=odtwarzacz muzyki: biblioteka, listy, karaoke i muzyka z gier
+zbudowano=2026-12-18 05:37:06
+plik=muzyka/muzyka_20261218053706.plp
+rozmiar=96328
+sha256=20835d2f6f6ea8707b671209a2008398d36abddf9fae7c77d090409fc7ffe5d0
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[notatnik]
+ikona_sha256=afc04524314710c7e73d3eb02842159239868e6607ba0cb564ab72372d9c0599
+ikona=notatnik/ikona.iko
+kategoria=APLIKACJE
+tytul=NOTATNIK
+opis=edytor tekstu
+zbudowano=2026-12-18 05:37:06
+plik=notatnik/notatnik_20261218053706.plp
+rozmiar=29470
+sha256=f87eb3975a18ad015a6d74569fca29db5ead70d38a0252ffb87c99230cd85686
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[panel]
+ikona_sha256=4f4635986f75ea8226fd7497ef3cdd4488bd86dabb53248ba70d4af3ec7d6212
+ikona=panel/ikona.iko
+kategoria=SYSTEMOWE
+tytul=PANEL
+opis=ustawienia maszyny
+zbudowano=2026-12-18 05:37:06
+plik=panel/panel_20261218053706.plp
+rozmiar=65920
+sha256=f53027882a500e46fa1458122eee24eaf00e477a0c3a6bfeaf57b84b76b7a037
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[pietnastka]
+pin=repo
+szyfr=pin
+ikona_sha256=df507f402ef7986f06ba210b36950ac283b059e231456aca37a5ab2fe0e759db
+ikona=pietnastka/ikona.iko
+kategoria=GRY
+tytul=PIETNASTKA
+opis=15-puzzle
+zbudowano=2026-12-18 05:37:06
+plik=pietnastka/pietnastka_20261218053706.plpz
+rozmiar=19244
+sha256=62b20592986c5933d2c3698e0e5ca71be3f5b3258d2af348c29e53052570b4f3
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[pliki]
+ikona_sha256=0c0931c7f4a1277d5fb87c4447c8d053a1aa7d26189edd8e3b618fc143b56abb
+ikona=pliki/ikona.iko
+kategoria=SYSTEMOWE
+tytul=PLIKI
+opis=menedzer plikow
+zbudowano=2026-12-18 05:37:06
+plik=pliki/pliki_20261218053706.plp
+rozmiar=20874
+sha256=5dfc9ba5c2f4accaa507487fa1a63fd46a15566981922ecb5f2e4f9765daf01d
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[podglad]
+ikona_sha256=e8bc8e2239cda99a804595add664d85d5542e9f55d3848b01f170796f5ba9d27
+ikona=podglad/ikona.iko
+kategoria=APLIKACJE
+tytul=PODGLAD
+opis=podglad szesnastkowy
+zbudowano=2026-12-18 05:37:06
+plik=podglad/podglad_20261218053706.plp
+rozmiar=19453
+sha256=667073db6c4a0d94a9b7a16717f52b9f03771d5f18418f7529e14f08ea33be2d
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[pomocnik]
+ikona_sha256=dc57e5f222515fcbf2d8346e621160b31992ff4ea3f4a228263010a9af98e1af
+ikona=pomocnik/ikona.iko
+kategoria=SYSTEMOWE
+tytul=POMOCNIK
+opis=ksiazki pomocy maszyny i programow
+zbudowano=2026-12-18 05:37:06
+plik=pomocnik/pomocnik_20261218053706.plp
+rozmiar=117109
+sha256=bccfdc780baad6c2d2423612d72fe026faa3fbb58a80e812bdb09ffd9cdf18ae
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[profil]
+ikona_sha256=1f7392b198a93d55d257ff3a1073bdbd1a0cd302d301a574840085897d837d2b
+ikona=profil/ikona.iko
+kategoria=APLIKACJE
+tytul=PROFIL
+opis=awatar, osiagniecia ze wszystkich gier, znajomi i prywatnosc profilu gracza
+zbudowano=2026-12-18 05:37:06
+plik=profil/profil_20261218053706.plp
+rozmiar=83167
+sha256=8111844e5835f440d78f63e3cedbe3f40ce77fe96eaa4407c35fb09c3e0e0858
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[sigma]
+ikona_sha256=1515f9caf38f5da9a0b972023fc82f74ccb60d73c58ecc39b2c475e66615de8f
+ikona=sigma/ikona.iko
+kategoria=SYSTEMOWE
+tytul=SIGMA
+opis=nakladka konsolowa SIGMA
+zbudowano=2026-12-18 05:37:07
+plik=sigma/sigma_20261218053707.plp
+rozmiar=87073
+sha256=e5279e90f463b37a9ee97b30525067b2dc378ddccef81217440b79aced28d409
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[skryba]
+ikona_sha256=bd3fad00487f07d8a6cce86dededab90d07570e25ca046ecbb2b92bfc885a3ae
+ikona=skryba/ikona.iko
+kategoria=APLIKACJE
+tytul=SKRYBA
+opis=czytnik i edytor markdown
+zbudowano=2026-12-18 05:37:07
+plik=skryba/skryba_20261218053707.plp
+rozmiar=122131
+sha256=a97e787205b6dc459c06b763bfb51624ce499d3c5f393047e54527342f74a20a
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[ster]
+ikona_sha256=284a2c680432fd01a7434e32097b0df4da1176631cf8176dcb90037df36d35f7
+ikona=ster/ikona.iko
+historia_sha256=24775b5d03b77455f6d1d3e25d14a3849d2089b8c97c61ed046007a88f0a28c1
+historia=ster/zmiany.txt
+kategoria=APLIKACJE
+tytul=STER
+opis=serwer przez ssh: zasoby, uslugi i moduly do zarzadzania nimi
+zbudowano=2026-12-18 05:37:07
+plik=ster/ster_20261218053707.plp
+rozmiar=91270
+sha256=e5726bc6c120fb1567d85a7ee9f222bc8355295c613992de048ab94d41627567
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+zmiany=1.1: Swatka
+
+[stoper]
+ikona_sha256=93282d2ede7effbc0c9d7a008ae5fffdfd1a0a238c2f155050308109f61ab453
+ikona=stoper/ikona.iko
+kategoria=APLIKACJE
+tytul=STOPER
+opis=stoper, minutnik, zegar
+zbudowano=2026-12-18 05:37:07
+plik=stoper/stoper_20261218053707.plp
+rozmiar=19005
+sha256=135135513b8459b9cb1a3f9d2f53b7ed5dc2dee3f293f198846c7302953358a4
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[tablica]
+ikona_sha256=d0ef2c506d6a2806f6736fea6f02021a88637c91df44fc9fff2da9523fc57a27
+ikona=tablica/ikona.iko
+kategoria=APLIKACJE
+tytul=TABLICA
+opis=blogi i tablice w sieci G.A.B.R.I.E.L: strony ze skryby, dzialy, dziennik, pliki
+zbudowano=2026-12-18 05:37:08
+plik=tablica/tablica_20261218053708.plp
+rozmiar=303843
+sha256=83df611b0e399321a435602a6f3c835924397129478e0ccbbfe6918e7378791d
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[terminarz]
+ikona_sha256=81a0efdcdb1096117afa3e8c10eafb21d4c85a662e50c7db93df382554abe8a8
+ikona=terminarz/ikona.iko
+kategoria=APLIKACJE
+tytul=TERMINARZ
+opis=kalendarz z wydarzeniami, zadaniami i notatkami
+zbudowano=2026-12-18 05:37:07
+plik=terminarz/terminarz_20261218053707.plp
+rozmiar=62584
+sha256=fe692b9852d51a509fe248876f77c8fd15a483e89affff682094b271d43d8b35
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[tesaurus]
+ikona_sha256=acf1dadea1695dd8dec3d0a224dac09ee068ed105d233dbfc8feec9a34412797
+ikona=tesaurus/ikona.iko
+kategoria=APLIKACJE
+tytul=TESAURUS
+opis=bankowosc systemu tesaurus: rachunki, historia, przelewy, zlecenia stale
+zbudowano=2026-12-18 05:37:07
+plik=tesaurus/tesaurus_20261218053707.plp
+rozmiar=66314
+sha256=cf0e2c00f5c13f58c54f453316941894109be4cdc0f21281461c9e92a5eccbe5
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[teutonika]
+ikona_sha256=d5e23d8a0ca4e28c1e3d8eb482444bb17ae783faa661c12290802b65e69180a4
+ikona=teutonika/ikona.iko
+kategoria=APLIKACJE
+tytul=TEUTONIKA
+opis=pismo teutonskie: czytnik, edytor i nauka
+zbudowano=2026-12-18 05:37:08
+plik=teutonika/teutonika_20261218053708.plp
+rozmiar=161327
+sha256=7307ea44172886e576eb1bf934a1f375b2ddf8561644d01f52b4d6bc32f0e345
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[zipper]
+ikona_sha256=ec14e45bfd296a561648c692ff6e9118beea7685bf2630da0f98fa314308f571
+ikona=zipper/ikona.iko
+kategoria=APLIKACJE
+tytul=ZIPPER
+opis=pakowanie i rozpakowywanie archiwow zip
+zbudowano=2026-12-18 05:37:07
+plik=zipper/zipper_20261218053707.plp
+rozmiar=58402
+sha256=40718b1c8e181840fb8195a5d915ed5cc87bc05be347b025cf6dd61b201d6cc5
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[ad_altare_dei]
+pin=repo
+szyfr=pin
+ikona_sha256=37817aa7ec7ead95232758e3dc684e35b649c332cc45b8ee5d8528f3a5014752
+ikona=ad_altare_dei/ikona.iko
+kategoria=GRY
+tytul=AD ALTARE DEI
+zbudowano=2026-12-18 05:37:08
+plik=ad_altare_dei/ad_altare_dei_20261218053708.plpz
+rozmiar=458608
+sha256=cfa2237fd260e4293204339ec88a965161e9efaf7ec414f92fc5abafcb04dc26
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[cyberresorak]
+pin=repo
+szyfr=pin
+ikona_sha256=49a605ef339b3ff2d235d24a3b9da0b1d5eaebd7febe631975c0336e6d090f2e
+ikona=cyberresorak/ikona.iko
+kategoria=GRY
+tytul=CyberResorak
+opis=nocne wyscigi po miescie - kariera, policja, gangi
+zbudowano=2026-12-18 05:37:09
+plik=cyberresorak/cyberresorak_20261218053709.plpz
+rozmiar=3215600
+sha256=980d6a92e08f5f615f1740f2c888e7a76ef498b144777bc400c64e150d3daad8
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[contralearseos]
+pin=repo
+szyfr=pin
+ikona_sha256=19faf2ea42d5f2d432c36280d442582860e7ae8543296f4176e46815af2cd214
+ikona=contralearseos/ikona.iko
+kategoria=GRY
+tytul=CONTRA LEARSEOS
+opis=Gwardia Papieska kontra najlepszy narod swiata: strzelanka biegana, sam lub we dwoje
+zbudowano=2026-12-18 05:37:09
+plik=contralearseos/contralearseos_20261218053709.plpz
+rozmiar=3353897
+sha256=7d218c80623b5891eab27554aebea3115dcda5e8c80da18456567b8feb3480f8
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[cymbergaj]
+ikona_sha256=6cda235110e77332b3f4c776ff82d57715a00fe5fa82c2c4d064c075353eb3d2
+ikona=cymbergaj/ikona.iko
+kategoria=GRY
+tytul=CYMBERGAJ
+opis=cymbergaj na blacie z poduszka powietrzna - i Turniej Stolicy Apostolskiej 2100
+zbudowano=2026-12-18 05:37:08
+plik=cymbergaj/cymbergaj_20261218053708.plp
+rozmiar=151120
+sha256=c649788eefc84feba67f142eb52cd59571ca5151055c68aa65bd7e7e23609cac
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[egzorcysta]
+pin=repo
+szyfr=pin
+ikona_sha256=04238f6421b0cb39f96d246a5b69e8b6cb3c898cbf58860d9c0153e611dd87be
+ikona=egzorcysta/ikona.iko
+kategoria=GRY
+tytul=EGZORCYSTA
+opis=obrona miasta: labirynt z kropielnic, lichtarzy i dzwonnic przeciw diablom
+zbudowano=2026-12-18 05:37:09
+plik=egzorcysta/egzorcysta_20261218053709.plpz
+rozmiar=2233714
+sha256=a3f15b372b2b6532676c5d90c57111a6340d17e1e3c07e841a3370fb955622e5
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[f1vsquad]
+pin=repo
+szyfr=pin
+ikona_sha256=46cd081ff963cd0522aedbe5dcf6c636ed137697940bc7ac3ea7f98af6e0bfb2
+ikona=f1vsquad/ikona.iko
+kategoria=GRY
+tytul=F1 vs QUAD
+zbudowano=2026-12-18 05:37:09
+plik=f1vsquad/f1vsquad_20261218053709.plpz
+rozmiar=150354
+sha256=e7c0fdc8f41ebf0434bc48b41a38b4e094e440c4083f7d1e7a2c5a81733d4b67
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[jaslo1474]
+pin=repo
+szyfr=pin
+ikona_sha256=ba0de56650c321902b57c6d1a8cb7c9a99e647995f0dbd969b72639f0f325df5
+ikona=jaslo1474/ikona.iko
+kategoria=GRY
+tytul=JASŁO 1474
+opis=roguelite: znajdź kamień filozoficzny przed Węgrami i zniszcz go
+zbudowano=2026-12-18 05:37:10
+plik=jaslo1474/jaslo1474_20261218053710.plpz
+rozmiar=282360
+sha256=af3ff152361022da54e1219ca4b1a5b2dcac506f3887e75533e01fc0b0b5b7c2
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[karcianki]
+pin=repo
+szyfr=pin
+ikona_sha256=07ead5db1972bcaf812ac1e30f3e49f7d5730e6c23e98ab1fe3e01001d313ce1
+ikona=karcianki/ikona.iko
+kategoria=GRY
+tytul=KARCIANKI
+opis=tysiac, makao, kierki i duren - z komputerem i przez siec G.A.B.R.I.E.L
+zbudowano=2026-12-18 05:37:10
+plik=karcianki/karcianki_20261218053710.plpz
+rozmiar=124263
+sha256=122bf31119f517d812d2f2147bf9eef7f1278728cb10221946d354b74fb64427
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[kopacz]
+pin=repo
+szyfr=pin
+ikona_sha256=f91176bee362a91ff5a4d3f8c61979ef928cbaee4bedf1ae9074fbcd1ce9c8f2
+ikona=kopacz/ikona.iko
+kategoria=GRY
+tytul=KOPACZ
+opis=poszukiwacz skarbow w kurhanach pelnych upiorow
+zbudowano=2026-12-18 05:37:10
+plik=kopacz/kopacz_20261218053710.plpz
+rozmiar=1741341
+sha256=74e05ffaf13bbc07fb256e4439818130a6db23fac9103cb616c281329d4a0783
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[kosci]
+pin=repo
+szyfr=pin
+ikona_sha256=bfb65f83877837df976a7c7f13aab9a9aeb8eee5c9e1a7c8f367ec1e91cb3a26
+ikona=kosci/ikona.iko
+kategoria=GRY
+tytul=KOSCI
+opis=gra w kosci z kostkami specjalnymi - z komputerem, na szlaku i przez siec G.A.B.R.I.E.L
+zbudowano=2026-12-18 05:37:11
+plik=kosci/kosci_20261218053711.plpz
+rozmiar=198479
+sha256=d3af3898780bb0c599e0bea47315cba011368d2a3c0cd44f276e143908a1466e
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[krzyzowki]
+pin=repo
+szyfr=pin
+ikona_sha256=40cb1521ee6ec7d587cb63e66d4ded8d0eccc537202d57d930a8c8dd0043b88d
+ikona=krzyzowki/ikona.iko
+kategoria=GRY
+tytul=KRZYŻÓWKI
+opis=krzyzowki: klasyczna, mini, panoramiczna, szyfrowka, wypelnianka, wykreslanka
+zbudowano=2026-12-18 05:37:11
+plik=krzyzowki/krzyzowki_20261218053711.plpz
+rozmiar=462600
+sha256=b612b3be236e138976e1be514d4e8b362b97ab74f9d12907e5d6f69379294ee1
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[logiczne]
+pin=repo
+szyfr=pin
+ikona_sha256=d52679e73cf3814ab69b3406569213f946d0114e6ffd1cdaca92492617b5d3d8
+ikona=logiczne/ikona.iko
+kategoria=GRY
+tytul=LOGICZNE
+opis=mosty i przesuwanie skrzyn - zagadki bez zgadywania
+zbudowano=2026-12-18 05:37:11
+plik=logiczne/logiczne_20261218053711.plpz
+rozmiar=72286
+sha256=31f19d4ddc06267c54743da98d97c704b194119baf7d438a5d3303efd150e855
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[mini_futbol]
+pin=repo
+szyfr=pin
+ikona_sha256=6de07eb83461c75fb4141f6517b2448d1dee6ed98f7a128189af775cc5be3a57
+ikona=mini_futbol/ikona.iko
+kategoria=GRY
+tytul=MINI FUTBOL
+zbudowano=2026-12-18 05:37:12
+plik=mini_futbol/mini_futbol_20261218053712.plpz
+rozmiar=462767
+sha256=a638759553197b86c011833cae9cac78713be8b44bef8ea9297f36c56c5ca921
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[mahjong]
+pin=repo
+szyfr=pin
+ikona_sha256=c7e9969da44736c8a8849c64ef2af1694bad66d55fbb79cbb8f248d9786889e7
+ikona=mahjong/ikona.iko
+kategoria=GRY
+tytul=MAHJONG
+opis=pasjans mahjong - szesc ukladow, trzy oprawy, zawsze do rozwiazania
+zbudowano=2026-12-18 05:37:12
+plik=mahjong/mahjong_20261218053712.plpz
+rozmiar=61580
+sha256=a496ce24f544d2db6c4e183d543c6537363b9750c5e8c7a4a98c192ba42cddce
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[pancerka]
+pin=repo
+szyfr=pin
+ikona_sha256=c7f25e7274d326cc437a8ded32a8dcf2ecf3586814754416aa82a770aed183f5
+ikona=pancerka/ikona.iko
+kategoria=GRY
+tytul=PANCERKA
+opis=kolchoz na dalekim wschodzie broni wirowni uranu ciagnikami z karabinami
+zbudowano=2026-12-18 05:37:12
+plik=pancerka/pancerka_20261218053712.plpz
+rozmiar=1127101
+sha256=370c75c17fc7c76fe9cb77bcd5cf471dbbfd9007064591c738985a52f9b9a046
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[pasjans]
+pin=repo
+szyfr=pin
+ikona_sha256=aeea371ceecd893b3312c0f2bab3724d841b34d6d98271f15bdfb5685fa0bd98
+ikona=pasjans/ikona.iko
+kategoria=GRY
+tytul=PASJANS
+opis=pasjans klasyczny, pajak i wolne pola - z cofaniem i statystykami
+zbudowano=2026-12-18 05:37:12
+plik=pasjans/pasjans_20261218053712.plpz
+rozmiar=53100
+sha256=95a68b4f932327ca656b9becd6842341f50b2f91376e46fea701dc8f5a4971c0
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[piccomistrz]
+pin=repo
+szyfr=pin
+ikona_sha256=724144f2eea7a221b4b0c218f51d6ae9710b0807fe06cc78647c7028d4d03c4e
+ikona=piccomistrz/ikona.iko
+kategoria=GRY
+tytul=PICCOMISTRZ
+zbudowano=2026-12-18 05:37:12
+plik=piccomistrz/piccomistrz_20261218053712.plpz
+rozmiar=106288
+sha256=795bcda0630962405e99ba5dfb32bf2c6d9969851f6abda79ea848f1c61ccd1f
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[smocza_jama]
+pin=repo
+szyfr=pin
+ikona_sha256=a1b7188b572594da7f9e69ae9b3417fc8c8ce3ddd5cfe0b5294ddc5397e6154c
+ikona=smocza_jama/ikona.iko
+kategoria=GRY
+tytul=PINBALL
+opis=szesc stolow: Jama, CyberSiec, Glebina, Zegarmistrz, Kosmodrom, Lunapark
+zbudowano=2026-12-18 05:37:12
+plik=smocza_jama/smocza_jama_20261218053712.plpz
+rozmiar=109148
+sha256=ee61221f6ebc33ace27116ad26e20ed662e2696c008fde3686f76b750b247f30
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[planszowe]
+pin=repo
+szyfr=pin
+ikona_sha256=23e84d87714381074a2708c542f049a9ec02dc7cc738cfe5c59668e898051c6f
+ikona=planszowe/ikona.iko
+kategoria=GRY
+tytul=PLANSZOWE
+opis=reversi, mlynek, tryktrak i krolewski stol - z komputerem, we dwoje i przez siec G.A.B.R.I.E.L
+zbudowano=2026-12-18 05:37:13
+plik=planszowe/planszowe_20261218053713.plpz
+rozmiar=343312
+sha256=6631c1f6aa6932fc08ba24d2f407e3fd260dfe5cb15c1aabbc75320cea66f47d
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[prywatka]
+ikona_sha256=8a10cdb1dd6c1b5d7f0f5e7b0f6d8fb173b5230276652746262b377e4392842d
+ikona=prywatka/ikona.iko
+kategoria=GRY
+tytul=PRYWATKA
+opis=gry imprezowe przez siec G.A.B.R.I.E.L: kalambury, panstwa-miasta, tabu i czolko
+zbudowano=2026-12-18 05:37:13
+plik=prywatka/prywatka_20261218053713.plp
+rozmiar=147347
+sha256=fedbc95a7a07a015b3bf42edceddcccdb3076ed635e76d3a5cfc94c07996b45a
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[przechyl]
+pin=repo
+szyfr=pin
+ikona_sha256=01a9256bb1e6d54e287d143412a027b70c50c85888ce11ed9ccdb92190ad50d5
+ikona=przechyl/ikona.iko
+kategoria=GRY
+tytul=PRZECHYL
+opis=spadajacy ladunek na statku, ktory przechyla sie o 90 stopni
+zbudowano=2026-12-18 05:37:13
+plik=przechyl/przechyl_20261218053713.plpz
+rozmiar=1590152
+sha256=b04a2c6add227e948f01a61eaabcf7c280a1e7462c2f688d4326f0790d9fbf80
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[punktx]
+kategoria=GRY
+tytul=PUNKT X
+zbudowano=2026-12-18 05:37:13
+plik=punktx/punktx_20261218053713.plp
+rozmiar=207250
+sha256=855bdefd57bec44e2762fa4ec530697d32482d559413ddf360f2595d3a011610
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[rainyday]
+pin=repo
+szyfr=pin
+ikona_sha256=31a46b86c675c34e849d7e06efc74cc6f59ac2e9e3a841255816611d30902309
+ikona=rainyday/ikona.iko
+kategoria=GRY
+tytul=RAINY DAY
+opis=gry na deszczowy dzien - chinczyk, szczeki, statki, pilkarzyki, kropki, halma, weze i drabiny - z komputerem, przy jednym ekranie i przez siec G.A.B.R.I.E.L
+zbudowano=2026-12-18 05:37:13
+plik=rainyday/rainyday_20261218053713.plpz
+rozmiar=217312
+sha256=a7fa0843e9b30f84a51346711da5e2c6d5b77306c5e89b9dadff70feb8f47790
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[wazrzeczny]
+pin=repo
+szyfr=pin
+ikona_sha256=b2bd20d06fb228d2acdcc7536dee673229704cae0a23103fa4f5aa93176c321a
+ikona=wazrzeczny/ikona.iko
+kategoria=GRY
+tytul=WAZ RZECZNY
+zbudowano=2026-12-18 05:37:13
+plik=wazrzeczny/wazrzeczny_20261218053713.plpz
+rozmiar=82549
+sha256=794a60b3ff75664b167c743d7fc9f253f503aa389d7a5bce030b9983e493c902
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[sabina]
+pin=repo
+szyfr=pin
+ikona_sha256=d624e8b3090154c48c877a864cfcaf5a0f791ad5a0e2315efed346dd60cefc94
+ikona=sabina/ikona.iko
+kategoria=GRY
+tytul=SABINA
+opis=Swinka morska Sabina lapie spadajace przysmaki w ich kolorze
+zbudowano=2026-12-18 05:37:13
+plik=sabina/sabina_20261218053713.plpz
+rozmiar=64926
+sha256=653eaeef3e2b0cf947ffd2d8c773d5d5698b268d4d5693cc9ca4edb05b2ae05b
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[saletra]
+pin=repo
+szyfr=pin
+ikona_sha256=2598b1f86b4dff9374903f6dcef9adb817a553126a9da600364083e9f36d128c
+ikona=saletra/ikona.iko
+kategoria=GRY
+tytul=SALETRA
+opis=gornicy z prochem w kopalni soli, do czterech osob
+zbudowano=2026-12-18 05:37:14
+plik=saletra/saletra_20261218053714.plpz
+rozmiar=1281709
+sha256=4b42b34552def857e6932cac65a4eeb52f82fa76913ee5eff74169008e257cd3
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[saper]
+pin=repo
+szyfr=pin
+ikona_sha256=4f68236efb8a9b5af5713da787330ecdb44802ec0ff218aeafe169d6e6fe8da4
+ikona=saper/ikona.iko
+kategoria=GRY
+tytul=SAPER
+opis=klasyczne pole minowe w czterech oprawach
+zbudowano=2026-12-18 05:37:14
+plik=saper/saper_20261218053714.plpz
+rozmiar=50102
+sha256=70e67ea7af04c1a9d37aba39690e7cf164bccd044872d9da07dddcc28b3678fb
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[seculum]
+pin=repo
+szyfr=pin
+ikona_sha256=97981fcecb21b17cdd35f6e2f8138d61d25e5c26a3b61c8cf3ee9cfa3d571d32
+ikona=seculum/ikona.iko
+kategoria=GRY
+tytul=SECULUM
+zbudowano=2026-12-18 05:37:18
+plik=seculum/seculum_20261218053718.plpz
+rozmiar=2770154
+sha256=b1decf10778125f16e5f0607329fb68406cdff4119b3af53f3733e8d38a30a8e
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[sudoku]
+pin=repo
+szyfr=pin
+ikona_sha256=a07be3f8049d6ce0c89ff9c72bb332cac46d738c6938a6917b7f400a96329b34
+ikona=sudoku/ikona.iko
+kategoria=GRY
+tytul=SUDOKU
+opis=sudoku klasyczne, killer i sudoku x - w czterech oprawach
+zbudowano=2026-12-18 05:37:14
+plik=sudoku/sudoku_20261218053714.plpz
+rozmiar=83627
+sha256=9a22cfa9f98255caabf404cdeefa3b18d9278d1b188761278a7aa5d469eb8474
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[sworzen]
+pin=repo
+szyfr=pin
+ikona_sha256=865797be5d72fef3d54f6849f7066ddf60900ffb2a229e801fc0edb8b9ad46d4
+ikona=sworzen/ikona.iko
+kategoria=GRY
+tytul=SWORZEN CHWYTA
+opis=Pan Marian rzuca, Sworzen biegnie, a internet patrzy, czy chwyta
+zbudowano=2026-12-18 05:37:15
+plik=sworzen/sworzen_20261218053715.plpz
+rozmiar=1735811
+sha256=2614f388611e6bfe1c5f76db69dfbfb1c626be03d2ca92c599f5f60336b8ebcb
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[szachy]
+pin=repo
+szyfr=pin
+ikona_sha256=e4a00e902c4a8ce9fd3c7a3a5544698f68e9cdb06bc90752ba386e29c827b27b
+ikona=szachy/ikona.iko
+kategoria=GRY
+tytul=SZACHY
+opis=szachy i warcaby z komputerem, we dwoje i przez siec G.A.B.R.I.E.L
+zbudowano=2026-12-18 05:37:15
+plik=szachy/szachy_20261218053715.plpz
+rozmiar=116774
+sha256=b19433079a3232732e9c61e2c2b15b8105ad6aaac776618ef8e067b4a6c116fb
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[tropicana]
+pin=repo
+szyfr=pin
+ikona_sha256=c46bd45a597d5725784200ba123b493566ac82c3f84680ea9315d554f029bdb2
+ikona=tropicana/ikona.iko
+kategoria=GRY
+tytul=TROPICANA
+zbudowano=2026-12-18 05:37:16
+plik=tropicana/tropicana_20261218053716.plpz
+rozmiar=728725
+sha256=cb47a06a86a9dd86de74a03f141cc4a6dbfebb2f056148a5bf3cbe7ae30828a6
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[wykoleo]
+pin=repo
+szyfr=pin
+ikona_sha256=e2029a195d6c1e7a387596fd6d11ee8cc4f9ea05fa80045ecbf81e9f040ec5b9
+ikona=wykoleo/ikona.iko
+kategoria=GRY
+tytul=WYKOLEO
+opis=buduj tor przed parowozem - rab, kuj i nie daj mu stanac
+zbudowano=2026-12-18 05:37:15
+plik=wykoleo/wykoleo_20261218053715.plpz
+rozmiar=252457
+sha256=6d634de11674d1cb736d9d9a0fa4ebe065c6c04fbe169cc73e301cbf89232570
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[demo_graficzne]
+kategoria=APLIKACJE
+tytul=DEMO GRAFICZNE
+zbudowano=2026-12-18 05:37:15
+plik=demo_graficzne/demo_graficzne_20261218053715.plp
+rozmiar=73546
+sha256=2fecc9f9b16eb06e57b1f1ccec8684905b4f71c57b1e1da5cad34bb1949d9689
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[piccomistrz_nowy]
+ikona_sha256=b1de1086f1619c8f7a2592c64f8424a690ea581308f30e48882f924ed865130e
+ikona=piccomistrz_nowy/ikona.iko
+kategoria=GRY
+tytul=PICCOMISTRZ
+zbudowano=2026-12-18 05:37:16
+plik=piccomistrz_nowy/piccomistrz_nowy_20261218053716.plp
+rozmiar=158535
+sha256=48b081d2bd3d84fd167898511b1075664444143aa9c5f278b7cb8cbef3a56bfd
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[zuk_2000]
+pin=repo
+szyfr=pin
+ikona_sha256=7e401612857100872a269e20ae673028c0ead3487f4a2109a08e2e1f6b224a98
+ikona=zuk_2000/ikona.iko
+kategoria=GRY
+tytul=ŻUK 2000
+zbudowano=2026-12-18 05:37:17
+plik=zuk_2000/zuk_2000_20261218053717.plpz
+rozmiar=407596
+sha256=9a68de4b305a273046d2f3dda1a71d6e3f8842d3631d73b5976226074cb63072
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[astrolabium]
+ikona_sha256=69b7b742487ca44a56bbd7a4e6c956160883e297e377093ae4d23c4cc9a8566d
+ikona=astrolabium/ikona.iko
+kategoria=SIECIOWE
+wymaga=internet
+tytul=ASTROLABIUM
+opis=Co dzis widac na niebie: chmury, ksiezyc, zorza, przeloty satelitow
+zbudowano=2026-12-18 05:37:16
+plik=astrolabium/astrolabium_20261218053716.plp
+rozmiar=92369
+sha256=0f7e4b97b88ad679a25dcc53ed901fcb1b7b1682aa55ebf39ad796b001b83684
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[bilans]
+ikona_sha256=67f9631080717cf55d798c907a82be9834cf34cf6501f8eb9650ba26815e92a0
+ikona=bilans/ikona.iko
+kategoria=SIECIOWE
+wymaga=internet
+tytul=BILANS
+opis=kursy walut i zloto NBP
+zbudowano=2026-12-18 05:37:17
+plik=bilans/bilans_20261218053717.plp
+rozmiar=49994
+sha256=b24a672eaa13ed5404a562177031b037b9e2b6478aeeed04f3ff02bcb14ec81b
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[grom]
+ikona_sha256=b8765c26b0bf5074c8d585a873adbae3e9bfae055b40e37de8b1cebe15865ded
+ikona=grom/ikona.iko
+kategoria=SIECIOWE
+wymaga=internet
+tytul=GROM
+opis=pogoda, powietrze i ostrzezenia
+zbudowano=2026-12-18 05:37:17
+plik=grom/grom_20261218053717.plp
+rozmiar=51229
+sha256=3596378eeb02a3709e324f2dd74c280c4569414ec4240bec5b1d6d781cc3dfce
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[hydro]
+ikona_sha256=7446a6d32897681787b0642d340033d41c2330d817ae6717d216178a191a101c
+ikona=hydro/ikona.iko
+kategoria=SIECIOWE
+wymaga=internet
+tytul=HYDRO
+opis=stany rzek i jakosc powietrza
+zbudowano=2026-12-18 05:37:17
+plik=hydro/hydro_20261218053717.plp
+rozmiar=24868
+sha256=4a956a36aada2affbbb738d48bf5394b5eeacc068a36b46897ea0240e7f8ec0b
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[mapa]
+ikona_sha256=fea6bbf1d879216ce2cb5a16c05f746b2dd8696cafa3c5f8f7c544237fbcaae8
+ikona=mapa/ikona.iko
+kategoria=SIECIOWE
+wymaga=internet
+tytul=MAPA
+opis=mapa swiata z OpenStreetMap, tryb offline
+zbudowano=2026-12-18 05:37:17
+plik=mapa/mapa_20261218053717.plp
+rozmiar=77027
+sha256=1ec1b4093f3fe127a3128a003d43b2707adc06771f9e715f29f4c3bcc7d6f476
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[panstwo]
+ikona_sha256=96e50520ef39f2fa637e66d4ab5c47c2cce7934317627a6e49bf573ba614999c
+ikona=panstwo/ikona.iko
+kategoria=SIECIOWE
+wymaga=internet
+tytul=PANSTWO
+opis=sejm, dziennik ustaw, swieta
+zbudowano=2026-12-18 05:37:17
+plik=panstwo/panstwo_20261218053717.plp
+rozmiar=37883
+sha256=44967df497e4c273971de79fb9c8b3d2f64c7361bf2b483ba6bb19f214fe281f
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[herold]
+ikona_sha256=d8d5ce9caf1b44e359139a5146607272f7e8e6240f600209acbd652a6f904148
+ikona=herold/ikona.iko
+kategoria=SIECIOWE
+wymaga=internet
+tytul=HEROLD
+zbudowano=2026-12-18 05:37:18
+plik=herold/herold_20261218053718.plp
+rozmiar=64724
+sha256=cee83bec8abefc7fa8f191be6bafb4f862760b32748b718816cd038daf9ee33f
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[tronmaster]
+ikona_sha256=201088b1240a70dc9488fc0f15ccc6595faf9331a71694ea1956d559efdc17d5
+ikona=tronmaster/ikona.iko
+kategoria=SIECIOWE
+wymaga=internet
+tytul=TRONMASTER
+zbudowano=2026-12-18 05:37:18
+plik=tronmaster/tronmaster_20261218053718.plp
+rozmiar=96436
+sha256=55bb2892c65e5d613217531be97ebb5f248689ff137a196f1bda687ba8be395f
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[diesel]
+ikona_sha256=1c21bc3e8669ceb371ece9a8454962a8b48d32836c46beee822e46fa45b46bc1
+ikona=diesel/ikona.iko
+kategoria=SIECIOWE
+wymaga=internet
+tytul=DIESEL
+opis=sklep z nowosciami umc-308: gry i programy za bilety, opinie i glosy
+zbudowano=2026-12-18 05:37:18
+plik=diesel/diesel_20261218053718.plp
+rozmiar=66381
+sha256=cdaf014736a237b55282e84a3ecec2183e1deb7279c9c2dc93bcf79741f1054d
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[profil]
+ikona_sha256=1f7392b198a93d55d257ff3a1073bdbd1a0cd302d301a574840085897d837d2b
+ikona=profil/ikona.iko
+kategoria=APLIKACJE
+tytul=PROFIL
+opis=awatar, osiagniecia ze wszystkich gier, znajomi i prywatnosc profilu gracza
+zbudowano=2026-12-18 06:14:20
+plik=profil/profil_20261218061420.plp
+rozmiar=90258
+sha256=7214986be8bd0576b749379e5519a912ca215314d1ab9ab973de4a1d62313032
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[tablica]
+ikona_sha256=d0ef2c506d6a2806f6736fea6f02021a88637c91df44fc9fff2da9523fc57a27
+ikona=tablica/ikona.iko
+kategoria=APLIKACJE
+tytul=TABLICA
+opis=blogi i tablice w sieci G.A.B.R.I.E.L: strony ze skryby, dzialy, dziennik, pliki
+zbudowano=2026-12-18 06:14:22
+plik=tablica/tablica_20261218061422.plp
+rozmiar=314925
+sha256=0e0ebf19d8c79b424623aa55d58c53dee957de597fc6ff9099ee5c29290ce9ad
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[kosci]
+pin=repo
+szyfr=pin
+ikona_sha256=bfb65f83877837df976a7c7f13aab9a9aeb8eee5c9e1a7c8f367ec1e91cb3a26
+ikona=kosci/ikona.iko
+kategoria=GRY
+tytul=KOSCI
+opis=gra w kosci z kostkami specjalnymi - z komputerem, na szlaku i przez siec G.A.B.R.I.E.L
+zbudowano=2026-12-18 06:14:28
+plik=kosci/kosci_20261218061428.plpz
+rozmiar=198750
+sha256=4943316bb8ebef7476dfae362df7514aac62970694bde108e9e5094fdc9224b7
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[prywatka]
+ikona_sha256=8a10cdb1dd6c1b5d7f0f5e7b0f6d8fb173b5230276652746262b377e4392842d
+ikona=prywatka/ikona.iko
+kategoria=GRY
+tytul=PRYWATKA
+opis=gry imprezowe przez siec G.A.B.R.I.E.L: kalambury, panstwa-miasta, tabu i czolko
+zbudowano=2026-12-18 06:14:33
+plik=prywatka/prywatka_20261218061433.plp
+rozmiar=147628
+sha256=b49c8c9721006ae7d2c4a66fcd2dac3d7310eccd893e5cee9f0c07e470ded582
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[tablica]
+ikona_sha256=d0ef2c506d6a2806f6736fea6f02021a88637c91df44fc9fff2da9523fc57a27
+ikona=tablica/ikona.iko
+kategoria=APLIKACJE
+tytul=TABLICA
+opis=blogi i tablice w sieci G.A.B.R.I.E.L: strony ze skryby, dzialy, dziennik, pliki
+zbudowano=2026-12-18 06:17:20
+plik=tablica/tablica_20261218061720.plp
+rozmiar=315067
+sha256=592b74f85b0035cae3766d1a52dd2910391988406d7e2cac824d3a471ea907cd
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+
+[profil]
+ikona_sha256=1f7392b198a93d55d257ff3a1073bdbd1a0cd302d301a574840085897d837d2b
+ikona=profil/ikona.iko
+kategoria=APLIKACJE
+tytul=PROFIL
+opis=awatar, osiagniecia ze wszystkich gier, znajomi i prywatnosc profilu gracza
+zbudowano=2026-12-18 06:30:40
+plik=profil/profil_20261218063040.plp
+rozmiar=99564
+sha256=195a19b215fc1530d1dcb31d79aea19f9b222e4b4b36382f5d39702350337c8b
+tworca=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c
+# podpis-ed25519=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c:0a40e97614c1439c99f0019cc019691e710c384f8ab19e5329eb501f9f40cfc3f9ac5ec59b78ac2138a53dffc0856b745c5f8624685661537b5d6dc63d3cd70a

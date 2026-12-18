@@ -1,0 +1,34 @@
+# UMC-308 - wydania systemu. Edytuj recznie albo megabuilder.py.
+# Blok na wydanie: [umc308], wersja=, zbudowano=, plik=, zmiany=
+tytul=Pracownia K-200
+
+[umc308]
+historia_sha256=b2f0e53d6a3addc1d4a8aae6d7e160f5b0fcfee2034726457832a863268ed076
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-18 05:37:56
+plik=system/umc308_20261218053756.love
+rozmiar=4658549
+sha256=30cbecffcf977784419da59c96a9ebd8d479916d9bc0718ebd8de4fa173afe69
+zmiany=ubrania znaja tworce gry, ze stroju znajomego do gry w chili
+
+[umc308]
+historia_sha256=13ad21b0b1c8fd518d50e0141bd5b8986d972f2ef72ecff308062f1d365e3873
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-18 06:15:40
+plik=system/umc308_20261218061540.love
+rozmiar=4683612
+sha256=4186aca708a722472ce8ecc7a8928e6a9b58da0b66d61e3e8b70616c9897a493
+zmiany=Profil: wszystkie gry i programy znajomych z czasem, prywatnosc jak na Steamie
+
+[umc308]
+historia_sha256=13ad21b0b1c8fd518d50e0141bd5b8986d972f2ef72ecff308062f1d365e3873
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-18 06:31:24
+plik=system/umc308_20261218063124.love
+rozmiar=4699866
+sha256=3df2a0c60446d31cc40b4f549a8899c659ee266a651100c4da0fe72028d171f1
+zmiany=Profil: wszystkie gry i programy znajomych z czasem, prywatnosc jak na Steamie
+# podpis-ed25519=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c:a5c0b18ccc0a6b8b8f9712e5399f81392d0817eacd94aa81c220dd1f21c847b31d2abcf4aec7faaaae0d3e102b4c786d1186f2a1055c3f55b4732fa807dcb60f
