@@ -1,0 +1,7 @@
+# SIGMA - co sie zmienilo. Najnowszy wpis na gorze.
+
+2026-12-25  2.3: ekran 320x180 i nowy uklad, krój systemu (wymaga systemu z trzema trybami ekranu i krojami)
+            karuzela z wiekszym kaflem i druga linia (co w srodku, ostatnio grane); GRY i PROGRAMY: wybor po lewej,
+            podglad z duza ikona i pelna nazwa po prawej; ustawienia w dwoch ramkach bez przewijania
+            (w ramce MASZYNA: Glosnosc, Autostart, Kineskop, Pomijaj ekran startowy)
+            karta gry, profil, port, pliki, zasilanie, o systemie, terminal i obrazy wygaszacza na caly ekran

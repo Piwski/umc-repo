@@ -1,0 +1,7 @@
+# NOTATNIK - co sie zmienilo. Najnowszy wpis na gorze.
+# Pierwsza linie wpisu przepisz do `zmiany=` w spis.txt repozytorium.
+
+2026-12-25  2.1: ekran 320x180: 15 wierszy zamiast 12 i kroj systemu, numery wierszy wlaczone od razu (Alt+N chowa)
+            tresc nadal w kolumnach o stalej szerokosci; kursor to cienka kreska; dluga nazwa pliku i dluga
+            odpowiedz w pasku nie wychodza poza ekran; klawiatura ekranowa nie zaslania paska
+            skroty, zapis i pliki bez zmian; wymaga systemu z trzema trybami ekranu

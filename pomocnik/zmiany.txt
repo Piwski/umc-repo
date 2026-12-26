@@ -1,0 +1,7 @@
+# POMOCNIK - co sie zmienilo. Najnowszy wpis na gorze.
+# Pierwsza linie wpisu przepisz do `zmiany=` w spis.txt repozytorium.
+
+2026-12-25  2.1: ekran 320x180 i kroje systemu; obok strony spis jej sekcji i linki "zobacz tez"
+            polka z opisami i pelnymi nazwami, numer strony w naglowku, kod i tabele na kroju o stalej szerokosci
+            trzy rozmiary tekstu to teraz kroj waski, zwykly i zwykly x2; spis obok znika przy duzym
+            okna i pole szukania podnosza sie nad klawiature ekranowa; wymaga systemu z trzema trybami ekranu
