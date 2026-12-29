@@ -1,0 +1,204 @@
+# UMC-308 - wydania systemu. Edytuj recznie albo megabuilder.py.
+# Blok na wydanie: [umc308], wersja=, zbudowano=, plik=, zmiany=
+tytul=Pracownia K-200
+
+[umc308]
+historia_sha256=b2f0e53d6a3addc1d4a8aae6d7e160f5b0fcfee2034726457832a863268ed076
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-18 05:37:56
+plik=system/umc308_20261218053756.love
+rozmiar=4658549
+sha256=30cbecffcf977784419da59c96a9ebd8d479916d9bc0718ebd8de4fa173afe69
+zmiany=ubrania znaja tworce gry, ze stroju znajomego do gry w chili
+
+[umc308]
+historia_sha256=13ad21b0b1c8fd518d50e0141bd5b8986d972f2ef72ecff308062f1d365e3873
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-18 06:15:40
+plik=system/umc308_20261218061540.love
+rozmiar=4683612
+sha256=4186aca708a722472ce8ecc7a8928e6a9b58da0b66d61e3e8b70616c9897a493
+zmiany=Profil: wszystkie gry i programy znajomych z czasem, prywatnosc jak na Steamie
+
+[umc308]
+historia_sha256=13ad21b0b1c8fd518d50e0141bd5b8986d972f2ef72ecff308062f1d365e3873
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-18 06:31:24
+plik=system/umc308_20261218063124.love
+rozmiar=4699866
+sha256=3df2a0c60446d31cc40b4f549a8899c659ee266a651100c4da0fe72028d171f1
+zmiany=Profil: wszystkie gry i programy znajomych z czasem, prywatnosc jak na Steamie
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-22 09:50:45
+plik=system/umc308_20261222095045.love
+rozmiar=4762108
+sha256=371724e3ac3e4c52b7bcd37bc1a46304cc5bd921d631291974ab5c3d55e3cb29
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-22 10:16:40
+plik=system/umc308_20261222101640.love
+rozmiar=4785485
+sha256=1c43ee16e8106c993cf90e4a171cd11f6a22f5b488d0d1042f9aa5f9c79c2b79
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-22 11:01:07
+plik=system/umc308_20261222110107.love
+rozmiar=4797826
+sha256=7b512640a813904cf0a281cb234bf6322c9cd58063fb5323c94cb7c76541dcba
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-22 12:15:43
+plik=system/umc308_20261222121543.love
+rozmiar=4830014
+sha256=d95f8f8980113f50e9c13855fb0fb18106eee8eb6f073e00b8875e0a9c7b954c
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-22 12:27:52
+plik=system/umc308_20261222122752.love
+rozmiar=4829659
+sha256=ed5ba65cfb92c13d256536bcf2620a416d00fe7758d41c3154ff2eff64459ccc
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-22 16:38:10
+plik=system/umc308_20261222163810.love
+rozmiar=4908650
+sha256=fa39543405ff3a5f90623717caa409bf20df7d4884d44ab1425839d8c3d675f8
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-22 17:05:26
+plik=system/umc308_20261222170526.love
+rozmiar=4933701
+sha256=24f5f2fd4dbed72d706a1fefe469121ca272a87e1a5832c01398b95925e89308
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-23 06:42:01
+plik=system/umc308_20261223064201.love
+rozmiar=4942853
+sha256=cb868119013ae8cbe7987e54ff65800cab802ad026d6c55272170d57a3834ba5
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-23 06:59:57
+plik=system/umc308_20261223065957.love
+rozmiar=4989045
+sha256=784a66ebd3a1eccbb68ffd6e0d94b258c1433bc5a7de4cef356545f3be95569b
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-23 08:23:44
+plik=system/umc308_20261223082344.love
+rozmiar=5101624
+sha256=4f24206092fe0802fe45e33de66a92c83ef44bdb17b2a8cf6355133fddfce65e
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=154b6da45b4493bf6bd852c5b56c76941baa61beaf1a5e6a0bc08354b6134ab4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-23 10:15:10
+plik=system/umc308_20261223101510.love
+rozmiar=5101820
+sha256=d252089170ab07c6843352d6b0e1227f260122633b99f2e05eff6b6a60d3c24e
+zmiany=postacie 3D: szyja zszyta z tulowiem i czesci garderoby CZESC 2
+
+[umc308]
+historia_sha256=fe7e5e20574ecd48e237b9ae6125f53090bfa6c5986b876b84964a5039f337b0
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-23 19:43:23
+plik=system/umc308_20261223194323.love
+rozmiar=5110303
+sha256=2b260606f7274f251881248bde97632a993730e61292a371cb90d4d9926c869e
+zmiany=Profil 3.0: ikony i opisy od znajomych, nowsza wersja gry wygrywa
+
+[umc308]
+historia_sha256=53b9f92f11b34495a5bd60ed130ed78800e7abb74e4fc23dc520eb606e307978
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-24 09:52:46
+plik=system/umc308_20261224095246.love
+rozmiar=5118852
+sha256=a1faa68f07485bfa78261e6fb3ebe2f84794f0427b2a173967995c75c9e3b146
+zmiany=postacie: kazdy przedmiot w dloni ma wlasna poze i wlasny ruch
+
+[umc308]
+historia_sha256=85f63020f8d64ddab32b0d29cd4c1b1df71288e6df7b92e4779a335d96302bac
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-25 06:58:44
+plik=system/umc308_20261225065844.love
+rozmiar=5170935
+sha256=92989905ddd1f072938ce5093a1c1c4f3a8bb4ab259a4b0735a3c67e55877ff4
+zmiany=swieta: maszyna wie, jakie jest dzis duze swieto, a programy je obchodza
+
+[umc308]
+historia_sha256=114e10c3ab7341d4cd8a0bada5b5b73715c3f40b254d957f777159c075d06733
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-25 17:39:32
+plik=system/umc308_20261225173932.love
+rozmiar=5198252
+sha256=07d727d6ba107e80047e2c7a5eb0fa6f2102fb11c103a5c7e06d3c604afe5e7e
+zmiany=ekran: program moze poprosic o 320x180 albo 480x270 (ekran= w program.cfg)
+
+[umc308]
+historia_sha256=2fb425c5e4050eb86eb935ce4e4aecadcc6ca72f7345f692dcd5cbfa88f16fc4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-25 20:01:26
+plik=system/umc308_20261225200126.love
+rozmiar=5222372
+sha256=430173ab39bbb57f6ca6d9e0f651d7c082fa1040ddc3a449f6188f101d916a5f
+zmiany=powloka: terminal w 320x180 z czytelniejsza czcionka
+
+[umc308]
+historia_sha256=2fb425c5e4050eb86eb935ce4e4aecadcc6ca72f7345f692dcd5cbfa88f16fc4
+historia=umc308/zmiany.txt
+wersja=v25
+zbudowano=2026-12-26 10:52:35
+plik=system/umc308_20261226105235.love
+rozmiar=5232521
+sha256=7fb4d5f6e63430d3fc8ab9f98bc6238f3c205210139cb09668ff6d1738c4b99f
+zmiany=powloka: terminal w 320x180 z czytelniejsza czcionka
+# podpis-ed25519=e88dffc3e11de0ea33b0c88c49c00988bcbf83d8f23dfc23402b2e9ddae8178c:05fc842600541bae498a6bb88e35d802e7d026eab16f20677bd7ddaca0fdc48096c17671642bb8bfff4a9891a4489ac56ed0d3ee6d2abf7fd0477d05b062a30f

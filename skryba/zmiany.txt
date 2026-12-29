@@ -1,0 +1,7 @@
+# SKRYBA - co sie zmienilo. Najnowszy wpis na gorze.
+# Pierwsza linie wpisu przepisz do `zmiany=` w spis.txt repozytorium.
+
+2026-12-25  2.5: ekran 320x180: spis treści stoi obok czytnika, numery linii i 13 wierszy w edytorze
+            kroje systemu (mała = wąski, średnia = zwykły, duża = zwykły x2), kod i tabele o stałej szerokości;
+            dłuższe nazwy na listach i w podglądzie; notatki i ustawienia w tym samym formacie co dotąd;
+            wymaga systemu z trzema trybami ekranu
